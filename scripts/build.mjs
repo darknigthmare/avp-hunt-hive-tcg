@@ -122,7 +122,7 @@ const expected = '23a462d5fec16bf2feede14d1d69f1829e188db85df7860b3324127d2701d7
 if (hash !== expected) throw new Error('Standalone provenance hash mismatch.');
 
 const index = await readFile(resolve(root, 'index.html'), 'utf8');
-for (const asset of ['/assets/styles.css', '/src/data.js', '/src/art-manifest.js', '/src/engine.js', '/src/app.js', '/manifest.webmanifest']) {
+for (const asset of ['/assets/styles.css', '/src/data.js', '/src/alien-base.js', '/src/expansion.js', '/src/expansion-wave2.js', '/src/deck-productions.js', '/src/asymmetric-cards.js', '/src/asymmetric-decks.js', '/src/arsenal-cards.js', '/src/arsenal-decks.js', '/src/hive-cards.js', '/src/hive-decks.js', '/src/art-manifest.js', '/src/engine.js', '/src/asymmetric-rules.js', '/src/arsenal-rules.js', '/src/hive-rules.js', '/src/duel-save.js', '/src/collection.js', '/src/app.js', '/manifest.webmanifest']) {
   if (!index.includes(asset)) throw new Error(`index.html is missing ${asset}`);
 }
 
@@ -133,9 +133,74 @@ const cards = dataContext.window.AVP_DATA?.cards;
 if (!Array.isArray(cards) || cards.length !== expectedCardCount) {
   throw new Error(`Expected ${expectedCardCount} cards in src/data.js.`);
 }
+// The public offline snapshot must have a link for every historical card.
+new Script(await readFile(resolve(root, 'src', 'alien-base.js'), 'utf8'), { filename: 'src/alien-base.js' })
+  .runInContext(dataContext, { timeout: 2_000 });
+const alienBase = dataContext.window.AVP_ALIEN_BASE;
+if (
+  alienBase?.schema !== 'alien-base/tcg-public-v3' ||
+  !alienBase.byCardId ||
+  alienBase.registry?.v1 !== 68 ||
+  alienBase.revision !== '2026-11-02-tcg-v3-unified' ||
+  alienBase.registry?.v2 !== 652 ||
+  alienBase.codex?.entries?.length !== 68 ||
+  alienBase.codex?.researchWeapons?.length !== 200 ||
+  alienBase.codex?.researchLeads?.length !== 16 ||
+  alienBase.codex?.registryUpdates?.status !== 'MERGED_REFERENCE_IDS_RESEARCH_ONLY' ||
+  alienBase.codex?.registryUpdates?.candidateRegistryCount !== 652 ||
+  alienBase.codex?.registryUpdates?.newEntities?.length !== 20 ||
+  alienBase.codex?.registryUpdates?.works?.length !== 29 ||
+  alienBase.codex?.registryUpdates?.aliases?.length !== 3 ||
+  Object.keys(alienBase.byCardId).length !== expectedCardCount ||
+  cards.some(card => typeof alienBase.byCardId[card.id]?.id !== 'string')
+) {
+  throw new Error('The shared Alien_base snapshot is missing card links.');
+}
 const cardIds = cards.map((card) => card?.id);
 if (cardIds.some((id) => typeof id !== 'string' || !id.trim()) || new Set(cardIds).size !== expectedCardCount) {
   throw new Error('Card IDs in src/data.js are missing or duplicated.');
+}
+// Run the optional playable wave in a SEPARATE VM; the original 158-card
+// artwork provenance contract must continue validating its immutable baseline.
+const expansionContext=createContext({window:{},Intl,Date,Math});
+new Script(await readFile(resolve(root,'src','data.js'),'utf8'),{filename:'src/data.js'})
+  .runInContext(expansionContext,{timeout:2000});
+new Script(await readFile(resolve(root,'src','expansion.js'),'utf8'),{filename:'src/expansion.js'})
+  .runInContext(expansionContext,{timeout:2500});
+new Script(await readFile(resolve(root,'src','expansion-wave2.js'),'utf8'),
+  {filename:'src/expansion-wave2.js'}).runInContext(expansionContext,{timeout:3000});
+new Script(await readFile(resolve(root,'src','deck-productions.js'),'utf8'),
+  {filename:'src/deck-productions.js'}).runInContext(expansionContext,{timeout:3000});
+for(const file of ['asymmetric-cards.js','asymmetric-decks.js'])new Script(
+  await readFile(resolve(root,'src',file),'utf8'),{filename:'src/'+file}
+).runInContext(expansionContext,{timeout:3000});
+const live=expansionContext.window.AVP_DATA;
+if(live.cards.length!==891||live.expansion?.addedCount!==156||live.expansionWave2?.addedCount!==342
+  ||live.asymmetricEdition?.addedCount!==235||live.asymmetricEdition?.specializedDecks!==38
+  ||live.boosters?.length!==19
+  ||live.expansionDecks?.length!==318||live.productionDeckStatus?.added!==210
+  ||new Set(live.cards.map(c=>c.id)).size!==891
+  ||new Set(live.cards.slice(158).map(c=>c.sourceEntityId)).size!==494
+  ||live.expansionDecks.some(p=>Object.values(p.cards).reduce((a,b)=>a+b,0)!==30
+    ||Object.values(p.reserve).reduce((a,b)=>a+b,0)!==p.boxCount-30)){
+  throw new Error('Playable asymmetric catalogue has an invalid card, booster or 30+reserve deck inventory.');
+}
+// Validate the historical catalogue first, then the new dedicated arsenals/routes.
+const historicalCatalogue = JSON.stringify(live.cards);
+for (const file of ['arsenal-cards', 'arsenal-decks', 'hive-cards', 'hive-decks']) {
+  new Script(await readFile(resolve(root, 'src', file + '.js'), 'utf8'), {filename: file + '.js'})
+    .runInContext(expansionContext, {timeout: 10000});
+}
+const currentPlan = JSON.parse(await readFile(resolve(root, 'content-plan', 'manifest.json'), 'utf8')).implementation;
+if (JSON.stringify(live.cards.slice(0, 891)) !== historicalCatalogue ||
+    live.cards.length !== currentPlan.totalPlayableCards ||
+    live.expansionDecks.length !== currentPlan.totalDeckPresetsPlayable ||
+    live.boosters.length !== currentPlan.playableBoosters ||
+    new Set(live.cards.map(c => c.id)).size !== live.cards.length ||
+    !live.arsenalCoverage?.entries?.length || !live.hiveCoverage?.entries?.length ||
+    live.expansionDecks.some(p => Object.values(p.cards).reduce((a,b)=>a+b,0)!==30 ||
+      Object.values(p.reserve || {}).reduce((a,b)=>a+b,0)!==p.boxCount-30)) {
+  throw new Error('Arsenal/Hive catalogue differs from its preserved baseline or content manifest.');
 }
 const expectedDistribution = Object.freeze({
   cards: cardIds.length,
@@ -370,10 +435,25 @@ const required = [
   'assets/icon-192.png',
   'assets/icon-512.png',
   'src/data.js',
+  'src/alien-base.js',
+  'src/expansion.js',
+  'src/expansion-wave2.js',
+  'src/deck-productions.js',
+  'src/asymmetric-cards.js',
+  'src/asymmetric-decks.js',
   'src/art-manifest.js',
   'assets/art/manifest.json',
   'assets/art/scenes/home-hero-v1.webp',
   'src/engine.js',
+  'src/asymmetric-rules.js',
+  'src/arsenal-cards.js',
+  'src/arsenal-decks.js',
+  'src/hive-cards.js',
+  'src/hive-decks.js',
+  'src/arsenal-rules.js',
+  'src/hive-rules.js',
+  'src/collection.js',
+  'src/duel-save.js',
   'src/app.js',
 ];
 for (const file of required) {
