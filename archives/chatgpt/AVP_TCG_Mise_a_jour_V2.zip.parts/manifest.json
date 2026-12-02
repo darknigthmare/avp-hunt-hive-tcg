@@ -1,0 +1,218 @@
+{
+  "filename": "AVP_TCG_Mise_a_jour_V2.zip",
+  "size_bytes": 125111063,
+  "sha256": "3a01ec5e66c7b18184e2879a378c9ee191d37182193e5697e9f6725ca207f6bb",
+  "reconstruction": "Concaténer les fichiers part001, part002 et suivants dans l’ordre numérique. L’empreinte SHA-256 ci-dessus est celle du ZIP reconstitué.",
+  "parts": [
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part001",
+      "size_bytes": 3000000,
+      "sha256": "d7eac5b9fba294c9e97c47b578926a67170509c7a051d78cf5f28bc32d4b6e4c"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part002",
+      "size_bytes": 3000000,
+      "sha256": "95a8f1310d1e58644f731f85c1dadfbb70d0ba206716cca3f7c5b24b60445eb5"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part003",
+      "size_bytes": 3000000,
+      "sha256": "bcde40dd80a8e8aae0e342741babe81062c35f72306a9bc6d18a4657c8970593"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part004",
+      "size_bytes": 3000000,
+      "sha256": "8af8084c6201fc571fd178e9709317757a0cf8bac82d2a411771170443897247"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part005",
+      "size_bytes": 3000000,
+      "sha256": "24b9f530bb7425998bff42229ea3f90733eee53a05ef6d5daa669b164f30c43c"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part006",
+      "size_bytes": 3000000,
+      "sha256": "e30a5d89e01d7a9574fb3afb337c7064ef38ce78d844a85035371627f5724a81"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part007",
+      "size_bytes": 3000000,
+      "sha256": "421e14e2a2b6d0ca96732954963a72df734f2bb0e37703f1f769ed8ee542969e"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part008",
+      "size_bytes": 3000000,
+      "sha256": "57b213063ec859f2191e939be750d000cf5dc83fc48588dfac164d275542387c"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part009",
+      "size_bytes": 3000000,
+      "sha256": "9eadd4c4858271fea583f7750fb0046087330ab31f2dfca39804d87e39eefee1"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part010",
+      "size_bytes": 3000000,
+      "sha256": "03c6278f16fff2a97c3647792bcb19f2c44a25569831be030610fffbe47a3fc3"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part011",
+      "size_bytes": 3000000,
+      "sha256": "a79b329404b9d69056c91d0b09e909dfac09282cdab2716ddc2fce1f232ee679"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part012",
+      "size_bytes": 3000000,
+      "sha256": "42abd88992f990f42def1807678f29408a935fcd44342b247d19a97344750719"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part013",
+      "size_bytes": 3000000,
+      "sha256": "b10b0ec88377534bf92e7b4cd6a0c6a0884d31009704b9a97f6be1316942bd2a"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part014",
+      "size_bytes": 3000000,
+      "sha256": "f0c1f0cd4e8159ba77fb23f0aa6be97855c60981754fa77ee648f7ca0844d66c"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part015",
+      "size_bytes": 3000000,
+      "sha256": "1eb8c004f4053e5e08e94494d2b4be539571dd59ae5203b94aba279925a94321"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part016",
+      "size_bytes": 3000000,
+      "sha256": "486be58c57131450f7ff80413abcd4dbf54cfdd201e7e99f20542250e5e403ef"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part017",
+      "size_bytes": 3000000,
+      "sha256": "c358e80047d57a53c5b6b396962e536aaa87005b2b5112e2201bf8d2012cfd39"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part018",
+      "size_bytes": 3000000,
+      "sha256": "2d7191b57e06223f7a96dc2fc5009536371dd65a39d0957bf5d84e0d9740b22a"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part019",
+      "size_bytes": 3000000,
+      "sha256": "26add7e6c07cba26997ce50ce9ee85337177c7f6c8b3910a193b7b5aec9d7f83"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part020",
+      "size_bytes": 3000000,
+      "sha256": "8258e87ad7b9ff7ae541f152727e1721214cb30ddf75967c217db6a42931b2aa"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part021",
+      "size_bytes": 3000000,
+      "sha256": "79bd57131617ce359d7315d2d5bdccfa27a3cbe8672f16c1da85f5cdad141e4d"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part022",
+      "size_bytes": 3000000,
+      "sha256": "87a3ab43d7c3c6c47a46c496ff1720bd98ae77f59b77ca2e9b1e8cf2ecb8314d"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part023",
+      "size_bytes": 3000000,
+      "sha256": "e2b36d3f7205765b65440ea8cc9e12804a44e9240eb43cf17578ab9cdeef40d5"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part024",
+      "size_bytes": 3000000,
+      "sha256": "9f47d635cf4d70db29990d2009585038c77ae2a5b15e2f28f6ef9f32d7768d90"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part025",
+      "size_bytes": 3000000,
+      "sha256": "49ccb793509ef1206af1da1029bc503fd69d63560a63a0b1fd3bf7daa7bcdd69"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part026",
+      "size_bytes": 3000000,
+      "sha256": "4c5a5904618c9bbb9e2c336674b58dd40c126b92c10ed2250bbf957d670970d8"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part027",
+      "size_bytes": 3000000,
+      "sha256": "a6d1e68dc0ea3c4d674a94952cdd8a6dccd45575d0f0fc3a2ae32b2e138d59a7"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part028",
+      "size_bytes": 3000000,
+      "sha256": "622ec20209607906ea93056c8ec558e9d76395fab45c780ccd3224de3477e47f"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part029",
+      "size_bytes": 3000000,
+      "sha256": "1024e011eaedc0caf35af7018e24ce5fbfcd87d9932ff2295be1880855fb0e58"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part030",
+      "size_bytes": 3000000,
+      "sha256": "e9734fefdb44d96449796fb50d66fc724878db4332b566e2619fd4026996e2ef"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part031",
+      "size_bytes": 3000000,
+      "sha256": "fa3966b22fa49e61f69e049a243d2044784ed307ffb04edb9231caae3532f5cc"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part032",
+      "size_bytes": 3000000,
+      "sha256": "d969caba6aead686ac98fc544ec8cd81a4cf3969adcebad63998699add9d3875"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part033",
+      "size_bytes": 3000000,
+      "sha256": "0885950d632f2e9e59f14e54df582f02b7ebd6ba67bb070df02bc334d0683b55"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part034",
+      "size_bytes": 3000000,
+      "sha256": "72da2bf64ed0106c11bd62f458ec01c08449f5676a4190b200bf4d3f61fab9ac"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part035",
+      "size_bytes": 3000000,
+      "sha256": "0738c93ff44b1439c40b91a9fb9b71a79dfd36129c42ff101b38818712365543"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part036",
+      "size_bytes": 3000000,
+      "sha256": "daf4ccd6c462be38ce87e32dc6220d6479af8ce0bab22df3d0c8ab68a75a9965"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part037",
+      "size_bytes": 3000000,
+      "sha256": "203f5f97dca61753227b8ff7bed7bce996d903d919c533f22e2b6bfe33a24d9f"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part038",
+      "size_bytes": 3000000,
+      "sha256": "e2c6c670c56218254440123743ad9008e8dc5527f8692efccb1253f5708300eb"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part039",
+      "size_bytes": 3000000,
+      "sha256": "f74d3f2fe6c8ac1ff0a17faecb4e003fe1d65dd656601e7642481d8baef011e7"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part040",
+      "size_bytes": 3000000,
+      "sha256": "1ca780c3f11bb64e9978ae83cd4a93639469941ccceb104b805f9e71fc54f8bf"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part041",
+      "size_bytes": 3000000,
+      "sha256": "dd17bc5c72b5afacfd320cdca773bd95262594518ce9cd45ee1ee0b1c5472b71"
+    },
+    {
+      "file": "AVP_TCG_Mise_a_jour_V2.zip.part042",
+      "size_bytes": 2111063,
+      "sha256": "522717a64db263e8adac466b942a4fb67713106474c1713a94cbc157d5f13277"
+    }
+  ]
+}
