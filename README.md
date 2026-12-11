@@ -16,7 +16,7 @@ Le ZIP inchangé est divisé en 56 blocs binaires ordonnés d'au plus 8 Mio. Le 
 
 ## État de vérification
 
-L'original actuel et tous les membres du ZIP ont été contrôlés localement. La relecture réseau indépendante est en attente ; les indicateurs du manifeste restent `complete: false` et `remote_verified: false` jusqu'à sa réussite.
+L’original a été relu intégralement via l’API GitHub au commit fixé : **461 952 454 octets et 56 blocs** correspondent aux sources octet pour octet. Les **498 membres du ZIP** ont aussi passé les contrôles de taille, SHA-256, SHA-1, identité Git et CRC32. Le manifeste indique `complete: true` et `remote_verified: true`. `VERIFICATION.json` documente cette relecture du commit de contenu `e9c95d7331ecee2fc9bd3a570f8ba3a41cba67d1`. Les 56 blocs ont été comparés sur tous leurs octets par leurs représentations base64 complètes. Aucun clone n’a été réalisé. Les blocs et l’original restent inchangés lors de l’ajout de cette preuve.
 
 ## Vérifier et restaurer
 

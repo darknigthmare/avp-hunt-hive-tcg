@@ -4,8 +4,8 @@
   "repository": "darknigthmare/avp-hunt-hive-tcg",
   "branch": "archive/gpt-avp-tcg-illustrations-v2-153-original-20261211",
   "prepared_at_utc": "2026-12-11T16:26:00.184257+00:00",
-  "complete": false,
-  "remote_verified": false,
+  "complete": true,
+  "remote_verified": true,
   "original_file_count": 1,
   "total_original_bytes": 461952454,
   "files": [
@@ -555,5 +555,13 @@
       "H_PREDALIEN"
     ],
     "preserved_without_new_generation": true
+  },
+  "verification": {
+    "path": "VERIFICATION.json",
+    "sha256": "c746ee9d29960e4baadcad5d74497cc91228455dd2d62c49797d3a877ba1469d",
+    "verified_payload_commit": "e9c95d7331ecee2fc9bd3a570f8ba3a41cba67d1",
+    "verified_payload_tree": "f81b3b84ac4d9ecff59cc5165bb884ede53a2eea",
+    "verified_at_utc": "2026-12-11T16:52:17.754651+00:00",
+    "metadata_only_update_after_complete_byte_verification": true
   }
 }
