@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "format": "original-files-in-ordered-binary-chunks",
+  "repository": "darknigthmare/avp-hunt-hive-tcg",
+  "branch": "archive/gpt-avp-tcg-illustrations-v2-153-original-20261211",
+  "prepared_at_utc": "2026-12-11T16:26:00.184257+00:00",
+  "complete": false,
+  "remote_verified": false,
+  "original_file_count": 1,
+  "total_original_bytes": 461952454,
+  "files": [
+    {
+      "key": "avp-tcg-illustrations-v2-153",
+      "name": "AVP_TCG_Illustrations_V2_153_sur_158.zip",
+      "format": "zip",
+      "bytes": 461952454,
+      "sha256": "58038b56f934c584952ac5b03e001ac837906c0d4f2ff329b527fa33dfd4da10",
+      "sha1": "36e10d942f7cf01212334b189325e2a7653983bb",
+      "git_blob_sha1": "592b360b7d90dc6ce996f288c0be99e5679bb6bc",
+      "crc32": "81e83062",
+      "chunk_max_bytes": 8388608,
+      "chunks": [
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0001.bin",
+          "offset": 0,
+          "bytes": 8388608,
+          "sha256": "e60661f3f5180740916abb75313a0d67120e42793befa9e5889ce8ca47c6bd15",
+          "sha1": "12e64292915010a1eae665e509496541487b07be",
+          "git_blob_sha1": "e352f0550bebd6cec81f85a34129e7a9c5d04262",
+          "crc32": "cdd82ae7"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0002.bin",
+          "offset": 8388608,
+          "bytes": 8388608,
+          "sha256": "b638f494f7bbc2991784255922109f7d59412beb09e6a7be1329308cba44846e",
+          "sha1": "292b0c6b7037b2f2fbf7f3e9b3fdc621c34a09f6",
+          "git_blob_sha1": "f3c6b8af0a8437fe98bf18be5097e82b048cc1b9",
+          "crc32": "50aa4159"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0003.bin",
+          "offset": 16777216,
+          "bytes": 8388608,
+          "sha256": "a5d28958c7bf8db048455be46f8e92ea8ac3e341697e39838df58c1d7f6a2fd6",
+          "sha1": "3e7b346a059cafec7f9fe4f64b2bfffedb99c592",
+          "git_blob_sha1": "7cf2b0d19f985fc493c94e007164a8e9ccac1e80",
+          "crc32": "8cb51496"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0004.bin",
+          "offset": 25165824,
+          "bytes": 8388608,
+          "sha256": "d05438341e13607cd17f8ff74b3460dafb3c3f650c4f1b42fe06c02f4fe4a521",
+          "sha1": "a39aa6082beb91f402477f097c72665c1542779e",
+          "git_blob_sha1": "03a6abe48a66ede216f8fd3dabd99fff89ee8658",
+          "crc32": "a6eaf9e9"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0005.bin",
+          "offset": 33554432,
+          "bytes": 8388608,
+          "sha256": "37febdce574730e0903c30714e99cfdfd04921c71f89404fb75985eaadfd0d2d",
+          "sha1": "07ed0ee6af0d13a9cb79a50f0d113d83954e7856",
+          "git_blob_sha1": "e1814872977eb62e3e5b693330601921eed235b9",
+          "crc32": "052ae0b3"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0006.bin",
+          "offset": 41943040,
+          "bytes": 8388608,
+          "sha256": "36e95ed3dd104e6d3edb29efaf951d21d0f2468b10a16f6a9d26375ad99bc9b7",
+          "sha1": "a70e4fa0d1f40b8cf10ac92fb988a9c9b776ed5f",
+          "git_blob_sha1": "ec21c65f64b3109eab9982b10c201dfc9cf2818a",
+          "crc32": "bd9a75f4"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0007.bin",
+          "offset": 50331648,
+          "bytes": 8388608,
+          "sha256": "d44d508c611a54dbe65253fb337dcaa09184918fc4373eee8ddfe709d3b1ac86",
+          "sha1": "2b2410e929c8e76dd92931674380af1df1870e9a",
+          "git_blob_sha1": "88b5b6e979c4a3d2fefea94e781631a98b3aeaad",
+          "crc32": "c0ee189c"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0008.bin",
+          "offset": 58720256,
+          "bytes": 8388608,
+          "sha256": "b76dea0d181521e6defb015581b992acbe6a7490329b1a228b75d2da7102da5b",
+          "sha1": "1e62094db407cb3f89187cb8dc438b10ae0b4a1a",
+          "git_blob_sha1": "56105783618d3125b706b3fccb8e4e4d050894eb",
+          "crc32": "d652a84e"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0009.bin",
+          "offset": 67108864,
+          "bytes": 8388608,
+          "sha256": "28e78b4ab02590e5012079e4f3d4fafd488a097e46cae1449004fdd1c3821182",
+          "sha1": "a8bb2777f9cc5266a2b0cbdf23ef77418b02268b",
+          "git_blob_sha1": "9816278df69e79386d96b60cd29450a0e268c35c",
+          "crc32": "f748a9a8"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0010.bin",
+          "offset": 75497472,
+          "bytes": 8388608,
+          "sha256": "235bb432e397316a02c4c09a4b1c34ee8d982ef38d290725ca57cf0cf1e7e5a8",
+          "sha1": "3220f39a340a626149dd1157dde99045b8746a68",
+          "git_blob_sha1": "10c53bdbbbc2e2dd7011b477df1a944965619652",
+          "crc32": "aa60fcc2"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0011.bin",
+          "offset": 83886080,
+          "bytes": 8388608,
+          "sha256": "feac580ac82c9394adf88a3c7773a667efae7ebbfc7e35b17b961566ade86e88",
+          "sha1": "7769213ffa2714793485544a6127ed3295319b85",
+          "git_blob_sha1": "9d676fbff7bfff1da76fe197f08a328839081a28",
+          "crc32": "14b0d130"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0012.bin",
+          "offset": 92274688,
+          "bytes": 8388608,
+          "sha256": "76ae67c9de21f42bf82b41d4db5d08e08591eeaa8753db391b1d44840a802d01",
+          "sha1": "3a90acef1bb6a71b9dc221f59d347f1fbc621e80",
+          "git_blob_sha1": "bfef1a81de846551b6d463ff815dec918b0b54ee",
+          "crc32": "bcb8ced8"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0013.bin",
+          "offset": 100663296,
+          "bytes": 8388608,
+          "sha256": "d612e471e65ddb34286235d56c0708ef989c6cb96da0beaf5d7ad86d9228d77f",
+          "sha1": "cba127928f8038b5ef9d012a3adecb566f20597a",
+          "git_blob_sha1": "88e97872423c2324cba9aec1354a0de9a5eee47c",
+          "crc32": "e0d8f740"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0014.bin",
+          "offset": 109051904,
+          "bytes": 8388608,
+          "sha256": "6e862665117990da4780295ce36db63b1f9dbc923ba7aadf42f69ac94a6afc9c",
+          "sha1": "cc3da40e6eec9b4460cca0518f1f6da3971ddfb7",
+          "git_blob_sha1": "81b6f246be93bc0be4b79b9f3a88fc03a5f3cbf6",
+          "crc32": "62d95c94"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0015.bin",
+          "offset": 117440512,
+          "bytes": 8388608,
+          "sha256": "b60e816a47234dc6e91252304942077cecbb36d484edd0614139f42c37084a2d",
+          "sha1": "57bb16630f9c15b67186ae1df4c8bbc243d88bfc",
+          "git_blob_sha1": "0cc30559b0b897fde248a0b6ea8ae35dee4fa586",
+          "crc32": "b05afb44"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0016.bin",
+          "offset": 125829120,
+          "bytes": 8388608,
+          "sha256": "bdca3c63995ecef4774ab9b17d483c34acc6e95542034c57aa004b24cdf517e9",
+          "sha1": "5b68ace8acbe3c7abcd83ded4a3d5a20af6c4e94",
+          "git_blob_sha1": "77d2aaaf8d01d8382a99984fe6badfa33f0be46b",
+          "crc32": "4abf1d4f"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0017.bin",
+          "offset": 134217728,
+          "bytes": 8388608,
+          "sha256": "501fada6b4b67906f83bd9bf962cd4c22127b89c2d1a21226eb1798463f855d6",
+          "sha1": "8c797a0206bc04103ef84253f1ec5d24d592a9c2",
+          "git_blob_sha1": "a5a4553af3174936ca782046c236a97484f8afe2",
+          "crc32": "12199fb9"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0018.bin",
+          "offset": 142606336,
+          "bytes": 8388608,
+          "sha256": "966ac877af01fb16a48578d8b644c54f79c9019299cb3a34e1e65cf3c183daba",
+          "sha1": "63ce2034365ee935d09dfbc250fe0d421b895cc1",
+          "git_blob_sha1": "6ddeef8168bcb314b5f459b4cb052ce9fd8cb193",
+          "crc32": "97cd479e"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0019.bin",
+          "offset": 150994944,
+          "bytes": 8388608,
+          "sha256": "b3aac9f85baf404f76ae628959f20ead184243d7f6556bbcbc6ec74be41aac4d",
+          "sha1": "4956bc5bee859b66b0992a5795b89633e23359a3",
+          "git_blob_sha1": "dd48c9b219ad0b128b9a982cb5cb74c395018ab0",
+          "crc32": "691b2736"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0020.bin",
+          "offset": 159383552,
+          "bytes": 8388608,
+          "sha256": "b25db9e12f94e1e976ab5080db725a5704906aedcf74cdf10b2ce392f0e78ba3",
+          "sha1": "c01bb7a9f7ea2864b8bd135b0d26e2f26988b2e6",
+          "git_blob_sha1": "e13a195d9fd02aae607e7539487b43487661e34a",
+          "crc32": "a8902ae1"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0021.bin",
+          "offset": 167772160,
+          "bytes": 8388608,
+          "sha256": "c9b1ad740381873ffdfef0abbde3ef516bba148ed962324ff931904fc8a8294e",
+          "sha1": "e3cfc1b320a6815290e200c72ba91ee246d88655",
+          "git_blob_sha1": "88fdc4890e332b8ee7a72e8581eb615355e3829a",
+          "crc32": "162fb9ec"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0022.bin",
+          "offset": 176160768,
+          "bytes": 8388608,
+          "sha256": "39960fb5b38d16b2224643cfa726311e1d7451c0a8a63fc54f0ade5ce4f47282",
+          "sha1": "2b27deb6507a7cc22ea78432cb81a0a33a25317e",
+          "git_blob_sha1": "4764b82e609a5ad01bb45c0b7d468ec998d89550",
+          "crc32": "1dada804"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0023.bin",
+          "offset": 184549376,
+          "bytes": 8388608,
+          "sha256": "d3d750b3de4ef5c9e27036cd322f79c254fd0e393d6ed0aa148ff54d26c071af",
+          "sha1": "fa01aa961b5992a1260e856a0985ead05d975f27",
+          "git_blob_sha1": "b4493fd2698ad48544c5d146bbb3a6066a8c0edf",
+          "crc32": "aaf1cda1"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0024.bin",
+          "offset": 192937984,
+          "bytes": 8388608,
+          "sha256": "a5b49c3d9a4d2d31b987fe1abbf810156d938b4a6c194c6bc75b4e67bd45bdc4",
+          "sha1": "fb874af6931939125c41454f87daeec6b05358fc",
+          "git_blob_sha1": "8906cdb7266bcb47517dc2203804613567da5fe2",
+          "crc32": "af7b0fe7"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0025.bin",
+          "offset": 201326592,
+          "bytes": 8388608,
+          "sha256": "a43b59b318f4f3b3281d1e7ec75724350e03b60fae5b92170805e891637e1b77",
+          "sha1": "267455dd798d3b2da58b4bb3e8238af1e343f9fa",
+          "git_blob_sha1": "e25972dd798e3e2a8f53ee374dc63ea42ad29eed",
+          "crc32": "bdf4c456"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0026.bin",
+          "offset": 209715200,
+          "bytes": 8388608,
+          "sha256": "6c565d7f529a2597a79ab1b70d6bad847707a7931c423f0acc7775db15a84f46",
+          "sha1": "55eb0b351ecc2ce47a88b25fc0db04e48657f4bb",
+          "git_blob_sha1": "d8f31977a47194404927a6ebb96ecac13ec463f9",
+          "crc32": "ef58b575"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0027.bin",
+          "offset": 218103808,
+          "bytes": 8388608,
+          "sha256": "545561c08db87cc5cd8cd8d5bd9fdea84bf40614d12137aad53a0681464a4022",
+          "sha1": "ffe52ffe70cd008c8df1232e639ade8877dcf612",
+          "git_blob_sha1": "506bd390a6226ba217c6fe6b2272a646a8849cca",
+          "crc32": "25fbf9c5"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0028.bin",
+          "offset": 226492416,
+          "bytes": 8388608,
+          "sha256": "f223a1ef70a007c3bf43cdc44f71015515e63848df8b095b76698959942aa00b",
+          "sha1": "725b4c32d596e66668992044696e85c7d8da08a4",
+          "git_blob_sha1": "939b0f101bf7c54c1b41c751a4fcb597b04ce4ce",
+          "crc32": "90d73c0c"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0029.bin",
+          "offset": 234881024,
+          "bytes": 8388608,
+          "sha256": "b8b2a28a10eee0df2d84f71baad61721e7536ab21fb86bc610b72803e365f73c",
+          "sha1": "b05a80d7bec0b752beac6a122b53b2501f1a6da4",
+          "git_blob_sha1": "f07b2269fb3c780f99f42f2176e9ffd5d75a9832",
+          "crc32": "4df3c2b3"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0030.bin",
+          "offset": 243269632,
+          "bytes": 8388608,
+          "sha256": "7ed579bee9ef5ac49fe76ed24d68d01f49d345c0fe0e1fbdd6ab6efcc08b6ca2",
+          "sha1": "35113dcd6a8d7dc1c931b5f23a644e2f398f96f6",
+          "git_blob_sha1": "bb2ff7dcf579060303673c8b09aca9f9f7fe9971",
+          "crc32": "ae34b096"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0031.bin",
+          "offset": 251658240,
+          "bytes": 8388608,
+          "sha256": "c4acfdfd7cf5237c2fe8467e87dc510a777a90d61b6888d529227075825dcdb5",
+          "sha1": "34200ab727051a3ac1cd5c2b349337191028dbdd",
+          "git_blob_sha1": "01483af3004154cdabb226b43ec096f6ec8cfdd8",
+          "crc32": "99a419f2"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0032.bin",
+          "offset": 260046848,
+          "bytes": 8388608,
+          "sha256": "1a277b7857b4803b0e354f3f4e3a6f3da29d608e6050b11aebed4e1336f627fc",
+          "sha1": "2f39f698954b8b148bfbe2e0e181031f6c1dc15f",
+          "git_blob_sha1": "1ec85ada6c8458681e7ae1b8b2917f0746485ac1",
+          "crc32": "fef084dc"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0033.bin",
+          "offset": 268435456,
+          "bytes": 8388608,
+          "sha256": "8dcae59d24d732dfd485b7bac95a9db13f798ad04ef8d443fae30ff7e1f1f9c5",
+          "sha1": "1c9665fad3f04dc10067efdf99e1ec2a9c7d80e2",
+          "git_blob_sha1": "cb9b2348782e070f2a1c8c0b07726069d42bacdc",
+          "crc32": "c65b7f37"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0034.bin",
+          "offset": 276824064,
+          "bytes": 8388608,
+          "sha256": "998d34844951c08ac33308dbbb792275b68a8366e259086b904992f7631398c7",
+          "sha1": "5fc4ca1696ddace06607d4a4648fe3ddf9b9ad78",
+          "git_blob_sha1": "f320d99f512bd5e936cbfead277179c8cddee2e8",
+          "crc32": "5bff3277"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0035.bin",
+          "offset": 285212672,
+          "bytes": 8388608,
+          "sha256": "17e12f10250dd2229b663e6cf41224abd5430ca792b283a3e7bd34464c5d8735",
+          "sha1": "11e5e206b0fa3cacbeacd77804198fbe00c013cf",
+          "git_blob_sha1": "907e77224f6e3c04516e5de63f1d61a6389a897d",
+          "crc32": "57b96b8c"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0036.bin",
+          "offset": 293601280,
+          "bytes": 8388608,
+          "sha256": "d0ad76a2ed720976c3c32f9712824f545b9a2ada71a44ba748545d26a964cad3",
+          "sha1": "16920bc5e2d81fea0457e7fdf1091b5e6a6e0eaf",
+          "git_blob_sha1": "af5737bcf314738073823cbcdcf72db4ea6079eb",
+          "crc32": "410277b6"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0037.bin",
+          "offset": 301989888,
+          "bytes": 8388608,
+          "sha256": "be77591b494c9634685e91103d679d2fa80b298258e61fe6a9210e069e944bdd",
+          "sha1": "4ff04abd8be21b24a922be8740f3e40348f5844b",
+          "git_blob_sha1": "c0a326dbcee666fe9309a80dcd3b60b7cb4ea20d",
+          "crc32": "76dbc3f5"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0038.bin",
+          "offset": 310378496,
+          "bytes": 8388608,
+          "sha256": "e6273c58f3fe2c4e2979dd13319b25c3b022e039992f2f8a00437c199a0c7030",
+          "sha1": "a3fd1e04f3c071d0f442fa1fd43e2800f4c82a38",
+          "git_blob_sha1": "43746c0fe399f590db0c549bff6b9a193c4d98dc",
+          "crc32": "8430c2a4"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0039.bin",
+          "offset": 318767104,
+          "bytes": 8388608,
+          "sha256": "f6a1de5948f3780cc4231413c37f920f74bcdbea0b3ba319a15ac8976a7bb156",
+          "sha1": "baee88a34448b90d26a7bd51ad89945baf2b8e37",
+          "git_blob_sha1": "6bc97adf03a0d9c62bba1611296fa3b6a4124a3c",
+          "crc32": "402d9280"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0040.bin",
+          "offset": 327155712,
+          "bytes": 8388608,
+          "sha256": "f7afa8f51d32eaa5605ed7f93ef9d10972cea2722d948fde292b645793f6cb7b",
+          "sha1": "7488a8634761602ffa5c45d48d627149e21d0095",
+          "git_blob_sha1": "0d39b02a5634d5c51fe1d28112521c635f0d4565",
+          "crc32": "6533e8ac"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0041.bin",
+          "offset": 335544320,
+          "bytes": 8388608,
+          "sha256": "fa810834392ddeeeec9c651ea954cb594c73487b2d37dc7f6b356c1b7d3a2b85",
+          "sha1": "34c5e74da75989025145ebf7acd8f16bfd06aef2",
+          "git_blob_sha1": "ce542715efdf91820b2505e66c47c7588c9aed33",
+          "crc32": "64642bac"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0042.bin",
+          "offset": 343932928,
+          "bytes": 8388608,
+          "sha256": "2c533323dd8ab308422ed4898ade13ef7a87cd3d5a4c00467671838259c247f0",
+          "sha1": "943a08807e3c903eacd66e48016cea1195840406",
+          "git_blob_sha1": "e80d01e524de9eb2c1e1f111eea4afe939151d35",
+          "crc32": "3eb43b38"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0043.bin",
+          "offset": 352321536,
+          "bytes": 8388608,
+          "sha256": "f0a8418b0133917874b1b1c2122cc1d762dc68bc816bc611ea2ecfefda258b82",
+          "sha1": "3e0fe776c4a9be8152c9c3a1f77eadf25297a0a2",
+          "git_blob_sha1": "5de24acbe19dade33d9ed5e8e8d3df77de009168",
+          "crc32": "8b69ece8"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0044.bin",
+          "offset": 360710144,
+          "bytes": 8388608,
+          "sha256": "f5be0a802030afd9ca90be86de44054e5a9f78285200da1a9c85e14d5ca70def",
+          "sha1": "4ad3a8057095d8ae474dfd17f7fd7d5c1d2931d9",
+          "git_blob_sha1": "34093847d2ef870e768d7c8bbdc6af7ed1b20035",
+          "crc32": "960b6bff"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0045.bin",
+          "offset": 369098752,
+          "bytes": 8388608,
+          "sha256": "c82a5a47e6b1abc2041d726dd35accd18ee4f243d5d7d7aff715505714c60669",
+          "sha1": "85f097e736dd30bfd42f54ed0fdf85c14bb9b5f8",
+          "git_blob_sha1": "04c3e981d152ceac54c47cbd3e5f1ee8addc5e50",
+          "crc32": "d29619c6"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0046.bin",
+          "offset": 377487360,
+          "bytes": 8388608,
+          "sha256": "e66f97e70feaa431f5e5af0d8fc23dcf30ce8755f45dbca93059225c42dc8d9b",
+          "sha1": "6ad770ee6dbf877099fd8426bae64c2ad9f23fe4",
+          "git_blob_sha1": "369aeebdac26481148a58734f64b9d63e3db1c25",
+          "crc32": "9e0f8f42"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0047.bin",
+          "offset": 385875968,
+          "bytes": 8388608,
+          "sha256": "8a7d56da77544ac6e2c2577b7adac826e4a225356bce76cd7b148d6dfc5d1189",
+          "sha1": "29c2d3d3bd05da14e000409e0473a513fcec3498",
+          "git_blob_sha1": "6e5c285403e182ead62e6c1e8ca76f9daea36247",
+          "crc32": "eee02e03"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0048.bin",
+          "offset": 394264576,
+          "bytes": 8388608,
+          "sha256": "edffa4bdcc022556bcb8799d0e4cc083dff6bbae4040c6f0f6aa51d7d5d63e87",
+          "sha1": "fe0b825ccc6e69a64434b267edb6bcc9e8a8b1f6",
+          "git_blob_sha1": "7e4245e8e2653d25a440e1e4e7d31c492e440fed",
+          "crc32": "ebe28385"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0049.bin",
+          "offset": 402653184,
+          "bytes": 8388608,
+          "sha256": "96f86d6190d0090757311589cabdbb4ec3de1a9051c99f8a0d43537d98b14837",
+          "sha1": "3cf789c027baa86005bdc1a5d0c3caccd30ef274",
+          "git_blob_sha1": "76ffe74b8c1594b6e4bf0c380022bdb09d2f9915",
+          "crc32": "faf87760"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0050.bin",
+          "offset": 411041792,
+          "bytes": 8388608,
+          "sha256": "1ad1e854afe6a1ee379f605e14261cc676f7369d63ff74824a8a340c12a8f82e",
+          "sha1": "f965c366bb23b330f5717cbbc6e7d9249fa4d4f5",
+          "git_blob_sha1": "ef78ba4b605c0494a657e56b743debeea30639f4",
+          "crc32": "25d7de95"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0051.bin",
+          "offset": 419430400,
+          "bytes": 8388608,
+          "sha256": "413206144e0033e5cbd6b4e6d5f4ca6a800083fa75cb6227adc38df4df8d3f5f",
+          "sha1": "2605a56cf63885a9207817a83d30281bf46d24c9",
+          "git_blob_sha1": "d63cebb8e37adfffece3489f26830fe1546f2ed7",
+          "crc32": "f40616a1"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0052.bin",
+          "offset": 427819008,
+          "bytes": 8388608,
+          "sha256": "6d6d6c2fd01a6aa9f739d79d696b05d5902478debdac8dc3a1b9f9b8fc13bb17",
+          "sha1": "37e7a46962d23bd5b0cdbcc81b3f2e8b30a9879e",
+          "git_blob_sha1": "b897fea3198782e9fcdbd18f163087d6d599ab8b",
+          "crc32": "f8840c87"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0053.bin",
+          "offset": 436207616,
+          "bytes": 8388608,
+          "sha256": "2c5f2788721096f5b63529641c5a7142c44de2eb0bdf81a7f5ee043ad89de7e0",
+          "sha1": "d873cdd1060c7397f9940486f8fe60cfd021cb2f",
+          "git_blob_sha1": "25fe020278c8bfe64e82279a371237f6d3eafe23",
+          "crc32": "6d92ca4a"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0054.bin",
+          "offset": 444596224,
+          "bytes": 8388608,
+          "sha256": "1b09ad811bd1437dd1ef4f5f4bfb15f2accd449e333efaa4a261021c05559bb5",
+          "sha1": "03ce69b7edfa6eb2fc181481254d1f0261027738",
+          "git_blob_sha1": "f95b06262c2f53df3eec83811a50cd8e6e66ec46",
+          "crc32": "53b5a722"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0055.bin",
+          "offset": 452984832,
+          "bytes": 8388608,
+          "sha256": "6b48c319d1b7db8159349af4475107a4ccc8c57c5e534db1cc3651c304bd1f58",
+          "sha1": "94da67e06c4892ed0ba962882a064f92126ad13b",
+          "git_blob_sha1": "c09ba32ec502c14ad40b3aba27d7c71769dd1917",
+          "crc32": "a97bd2f5"
+        },
+        {
+          "path": "archives/avp-tcg-illustrations-v2-153/part-0056.bin",
+          "offset": 461373440,
+          "bytes": 579014,
+          "sha256": "8ef6c2bb461bb19a3751f6d5f9d1abe81959e35cbf219469995c1f6b161df845",
+          "sha1": "b581e5eee2e7c08853fdc5ceffe9cd2088f4a6a8",
+          "git_blob_sha1": "3797de49665d582cfb25d843bac4501f264c6180",
+          "crc32": "b90d9bb4"
+        }
+      ],
+      "member_count": 498,
+      "uncompressed_bytes": 480338702,
+      "members_manifest": "MEMBERS.json"
+    }
+  ],
+  "members_manifest": {
+    "path": "MEMBERS.json",
+    "sha256": "0c1b6d326c9ffe700f77b77897bc75b41442dfed3af8694f1f857b5f736647b7",
+    "zip_member_count": 498
+  },
+  "restore_script": "restore_archives.py",
+  "originals_preserved_without_transformation": true,
+  "public_metadata_omits_private_source_identifiers": true,
+  "historical_artwork_status": {
+    "catalogue_cards": 158,
+    "current_images": 153,
+    "missing_images": 5,
+    "existing_images_flagged_for_revision": 2,
+    "missing_ids": [
+      "X_QUEEN_MOTHER",
+      "X_BIG_CHAP",
+      "X_SCORCHED",
+      "X_WARDEN",
+      "T_X_PERFECT"
+    ],
+    "revision_ids": [
+      "Y_SCAR",
+      "H_PREDALIEN"
+    ],
+    "preserved_without_new_generation": true
+  }
+}
